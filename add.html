@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Add Expense - Expense Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>Add New Expense ✨</h1>
+    <form id="expenseForm">
+        <input type="date" id="date" required>
+        <input type="text" id="name" placeholder="Expense Name" required>
+        <input type="text" id="category" placeholder="Category" required>
+        <select id="type">
+            <option value="Expense">Expense</option>
+            <option value="Income">Income</option>
+        </select>
+        <input type="number" id="amount" placeholder="Amount" required>
+        <button type="submit">Add</button>
+    </form>
+    <button onclick="window.location.href='home.html'">Back Home</button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,329 @@
+/* ----------------- GENERAL ----------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(to right, #fff0f6, #f0e5ff);
+    min-height: 100vh;
+    color: #5a3e36;
+}
+
+/* ----------------- LOGIN & SIGNUP ----------------- */
+.login-background {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.login-container {
+    background: #ffffffcc; /* semi-transparent white */
+    backdrop-filter: blur(10px);
+    padding: 40px 35px;
+    border-radius: 30px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+    animation: fadeIn 1s ease-in-out;
+}
+
+.login-container h1 {
+    color: #8e5572;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.login-container .tagline {
+    color: #b07cae;
+    margin-bottom: 25px;
+    font-size: 16px;
+}
+
+.input-group {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 14px 20px;
+    border-radius: 20px;
+    border: 1px solid #e0cfd7;
+    font-size: 16px;
+    transition: all 0.3s;
+    background: #fff0f5;
+}
+
+.input-group input:focus {
+    border-color: #e49ec5;
+    outline: none;
+    box-shadow: 0 0 10px rgba(228, 158, 197, 0.3);
+}
+
+/* ----------------- BUTTONS ----------------- */
+button, .logout-btn, .delete-btn {
+    width: auto; /* smaller, elegant buttons */
+    padding: 10px 25px; 
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    box-shadow: 0 6px 15px rgba(246, 193, 204, 0.3);
+    background: linear-gradient(135deg, #f6c1cc, #d8b4f5);
+    border: none;
+    color: #5a3e36;
+    display: inline-block;
+    margin: 5px 5px;
+}
+
+button:hover, .logout-btn:hover, .delete-btn:hover {
+    background: linear-gradient(135deg, #e49ec5, #caa0f0);
+    transform: translateY(-2px);
+}
+
+/* Error message */
+.error-msg {
+    color: #ff4d6d;
+    margin-top: 10px;
+    font-weight: 500;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(-20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+/* ----------------- CONTAINER PAGES ----------------- */
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 50px auto;
+    background: #ffffffcc;
+    backdrop-filter: blur(10px);
+    padding: 30px 25px;
+    border-radius: 30px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+}
+
+/* Headings */
+h1 {
+    text-align: center;
+    color: #8e5572;
+    margin-bottom: 30px;
+    font-size: 32px;
+}
+
+/* ----------------- HOME PAGE CARDS ----------------- */
+.home-cards {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+.home-card {
+    flex: 1;
+    min-width: 200px;
+    background: linear-gradient(135deg, #ffecf5, #f7e6ff);
+    padding: 25px 20px;
+    border-radius: 25px;
+    text-align: center;
+    color: #8e5572;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.home-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.home-card h3 {
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+.home-card p {
+    font-size: 24px;
+    font-weight: 600;
+}
+
+/* ----------------- TABLES ----------------- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    overflow: hidden;
+    background: #fff0f5;
+}
+
+th, td {
+    border: 1px solid #e4cfe8;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background: #f6c1cc;
+    color: #5a3e36;
+}
+
+tr:hover {
+    background: #ffe6f2;
+    transition: background 0.3s;
+}
+
+/* ----------------- FORMS ----------------- */
+input, select {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 18px;
+    border-radius: 20px;
+    border: 1px solid #e0cfd7;
+    font-size: 16px;
+    background: #fff0f5;
+}
+
+/* ----------------- CHART ----------------- */
+canvas {
+    margin: 25px auto;
+    display: block;
+    max-width: 90%;
+}
+
+/* ----------------- ADMIN PAGE ----------------- */
+.admin-background {
+    background: linear-gradient(to right, #fff0f6, #f5ebff);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 50px 0;
+}
+
+.admin-container {
+    background: #ffffffcc;
+    backdrop-filter: blur(10px);
+    padding: 45px 35px;
+    border-radius: 30px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+    width: 95%;
+    max-width: 1000px;
+    text-align: center;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+/* ----------------- RESPONSIVE ----------------- */
+@media (max-width: 768px) {
+    .home-cards {
+        flex-direction: column;
+    }
+
+    .login-container, .admin-container, .container {
+        padding: 30px 20px;
+    }
+
+    table {
+        font-size: 14px;
+    }
+}
+
+/* ----------------- ADMIN PAGE ----------------- */
+.admin-background {
+    background: linear-gradient(to right, #fff0f6, #f5ebff);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 50px 0;
+}
+
+.admin-container {
+    background: #ffffffcc; /* semi-transparent white */
+    backdrop-filter: blur(10px);
+    padding: 45px 35px;
+    border-radius: 30px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+    width: 95%;
+    max-width: 1000px;
+    text-align: center;
+    animation: fadeIn 1s ease-in-out;
+}
+
+.admin-container h1 {
+    color: #8e5572;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.admin-container .tagline {
+    color: #b07cae;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+/* Table styling for admin page */
+.table-container {
+    overflow-x: auto;
+    margin-top: 25px;
+}
+
+#usersTable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    overflow: hidden;
+    background: #fff0f5;
+}
+
+#usersTable th, #usersTable td {
+    border: 1px solid #e4cfe8;
+    padding: 12px;
+    text-align: center;
+}
+
+#usersTable th {
+    background: #f6c1cc;
+    color: #5a3e36;
+}
+
+#usersTable tr:hover {
+    background: #ffe6f2;
+    transition: background 0.3s;
+}
+
+.delete-btn, .logout-btn {
+    width: auto;
+    padding: 10px 25px;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    box-shadow: 0 6px 15px rgba(246, 193, 204, 0.3);
+    background: linear-gradient(135deg, #f6c1cc, #d8b4f5);
+    border: none;
+    color: #5a3e36;
+    display: inline-block;
+    margin: 5px 5px;
+}
+
+.delete-btn:hover, .logout-btn:hover {
+    background: linear-gradient(135deg, #e49ec5, #caa0f0);
+    transform: translateY(-2px);
+}
+

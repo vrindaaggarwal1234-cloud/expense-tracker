@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Home - Expense Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>Hello, <span id="userGreeting"></span> 🌸</h1>
+    <div class="home-cards">
+        <div class="home-card">
+            <h3>Balance</h3>
+            <p id="balance">0</p>
+        </div>
+        <div class="home-card">
+            <h3>Total Income</h3>
+            <p id="totalIncome">0</p>
+        </div>
+        <div class="home-card">
+            <h3>Total Expense</h3>
+            <p id="totalExpense">0</p>
+        </div>
+    </div>
+    <div style="text-align:center;">
+        <button onclick="window.location.href='expenses.html'">View Expenses</button>
+        <button onclick="window.location.href='add.html'">Add Expense</button>
+        <button onclick="window.location.href='monthly.html'">Monthly Expenditure</button>
+        <button onclick="window.location.href='graph.html'">Expenditure Graph</button>
+        <button class="logout-btn" onclick="logout()">Logout</button>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
